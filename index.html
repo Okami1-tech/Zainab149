@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d20">
+<title>If Your Heart Is Tired 💜</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#100d20;color:#fff;
+ font-family:Georgia,serif;overflow-x:hidden;
+}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+main{position:relative;z-index:1;text-align:center;padding:40px 18px 70px}
+.eyebrow{font:10px Arial;letter-spacing:5px;color:#cbb4e8}
+h1{font-size:clamp(32px,8vw,47px);font-weight:normal;line-height:1.35;color:#f4dff2}
+.sub{font-size:15px;line-height:1.9;color:#cfc1df}
+.scene{height:350px;max-width:430px;margin:20px auto;position:relative}
+.moon{
+ position:absolute;top:25px;right:45px;font-size:65px;
+ color:#f8e4b8;filter:drop-shadow(0 0 25px #f8dda6);
+ animation:float 5s infinite;
+}
+.garden{
+ position:absolute;bottom:0;left:0;width:100%;height:140px;
+ border-radius:50% 50% 0 0;
+ background:radial-gradient(ellipse at bottom,#60416d66,transparent 75%);
+}
+.flower{position:absolute;bottom:35px;font-size:35px;
+ animation:sway 4s ease-in-out infinite}
+.f1{left:8%}.f2{left:27%;bottom:65px;animation-delay:1s}
+.f3{right:25%;bottom:58px;animation-delay:2s}
+.f4{right:5%;animation-delay:.5s}
+.butterfly{
+ position:absolute;top:130px;left:22%;font-size:32px;
+ animation:fly 9s ease-in-out infinite;
+ filter:drop-shadow(0 0 12px #d8a0ff);
+}
+.heart{
+ position:absolute;top:155px;left:50%;transform:translateX(-50%);
+ font-size:40px;color:#f2b5d7;
+ filter:drop-shadow(0 0 18px #ed90c8);
+ animation:beat 1.6s infinite;
+}
+.hands{position:absolute;top:210px;left:50%;transform:translateX(-50%);
+ font-size:48px;filter:drop-shadow(0 0 16px #e9b4e8)}
+button{
+ border:1px solid #d9b6e8;background:#67467d;color:white;
+ border-radius:30px;padding:15px 23px;font:15px Georgia;
+ cursor:pointer;margin:18px 0;
+ box-shadow:0 0 25px #c38adb44;
+}
+.letter{
+ display:none;max-width:480px;margin:25px auto 0;
+ padding:26px 21px;border:1px solid #d9b4e65c;
+ border-radius:23px;background:#211a31ee;
+ box-shadow:0 0 40px #b27ac72b;text-align:left;
+}
+.letter.show{display:block;animation:reveal 1.3s}
+.letter h2{text-align:center;font-weight:normal;color:#f5d8ef;font-size:27px}
+.letter p{font-size:16px;line-height:2;color:#eee3f1}
+.divider{text-align:center;color:#d8b3e6;letter-spacing:8px;margin:25px}
+.end{text-align:center;color:#f2c7e6;font-size:19px;line-height:1.9}
+footer{margin-top:35px;font:10px Arial;letter-spacing:3px;color:#9888a8}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(8deg)}}
+@keyframes fly{
+ 0%{transform:translate(0,0) rotate(0)}
+ 30%{transform:translate(100px,-45px) rotate(12deg)}
+ 65%{transform:translate(210px,25px) rotate(-10deg)}
+ 100%{transform:translate(0,0) rotate(0)}
+}
+@keyframes beat{0%,100%{scale:1}20%{scale:1.2}40%{scale:1}60%{scale:1.1}}
+@keyframes reveal{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<main>
+ <div class="eyebrow">A LITTLE PLACE FOR YOUR HEART</div>
+ <h1>If Your Heart<br>Is Tired, Rest Here.</h1>
+ <p class="sub">
+ You don't have to be strong every moment.<br>
+ You are allowed to breathe.
+ </p>
+
+ <div class="scene">
+  <div class="moon">☾</div>
+  <div class="butterfly">🦋</div>
+  <div class="heart">♥</div>
+  <div class="hands">🤲</div>
+  <div class="garden"></div>
+  <div class="flower f1">🌷</div>
+  <div class="flower f2">🌸</div>
+  <div class="flower f3">🌹</div>
+  <div class="flower f4">🌷</div>
+ </div>
+
+ <p class="sub">
+ Somewhere beneath all the noise,<br>
+ you deserve a little peace.
+ </p>
+
+ <button onclick="openLetter()">A message for your heart 💌</button>
+
+ <section class="letter" id="letter">
+  <h2>My Sarauniya ta 💜</h2>
+  <div class="divider">♡ ✧ ♡</div>
+
+  <p>
+   My love, I know your heart has been through so much.
+   I know the news we received wasn't what we prayed for.
+   I know there are things you wish you could change,
+   words you wish you didn't have to hear,
+   and moments when everything feels overwhelming.
+  </p>
+
+  <p>
+   I wish I could take away the pain you're feeling.
+   I wish I could sit beside you, hold your hands
+   and remind you that you don't have to explain
+   every tear or hide every difficult emotion.
+  </p>
+
+  <p>
+   Sweetheart, please don't ever think you have failed me.
+   You are not a disappointment.
+   You don't have to apologise for being hurt.
+   You don't have to pretend to be okay just to make me happy.
+  </p>
+
+  <p>
+   I see your efforts.
+   I see the love you have shown me.
+   I remember your prayers, your encouragement,
+   your beautiful words and the way you have tried
+   to make our journey easier.
+   None of that is forgotten.
+  </p>
+
+  <p>
+   I want your happiness, not just a wedding.
+   I want your peace, not just an answer to our difficulties.
+   I want you to feel respected, valued and loved.
+   And I want us to keep treating each other gently,
+   even when life is not gentle with us.
+  </p>
+
+  <p>
+   We don't know everything Allah has written for tomorrow.
+   But we know that we can turn to Him today.
+   We can make dua, seek guidance, be patient
+   and take the next right step without losing ourselves
+   in the weight of what we cannot control.
+  </p>
+
+  <p>
+   If today you feel tired, rest.
+   If you need to cry, cry.
+   If you need someone to listen, I want to listen.
+   You don't have to carry a smile every day.
+  </p>
+
+  <p>
+   Thank you for being part of my life.
+   Thank you for every sincere effort.
+   I pray that Allah rewards your heart with peace
+   beyond what words can describe.
+  </p>
+
+  <div class="divider">♡ ✧ ♡</div>
+  <div class="end">
+   May Allah heal what hurts.<br>
+   May Allah ease what feels impossible.<br>
+   May Allah guide every step.<br>
+   May Allah grant your heart tranquillity.<br><br>
+   You are appreciated, my Queen.<br>
+   You are precious, my Hayati.<br><br>
+   I love you, Sarauniya. 💜<br><br>
+   <small style="font-size:14px">Your Hamzain — Muhammad</small>
+   <br><br>🤲 Ameen.
+  </div>
+ </section>
+ <footer>MADE WITH LOVE · FOR SARAUNIYA</footer>
+</main>
+
+<script>
+const canvas=document.getElementById("sky");
+const ctx=canvas.getContext("2d");
+let stars=[],w,h;
+function resize(){
+ w=canvas.width=innerWidth;
+ h=canvas.height=innerHeight;
+ stars=Array.from({length:220},()=>({
+  x:Math.random()*w,y:Math.random()*h,
+  r:Math.random()*1.5+.2,
+  p:Math.random()*6,s:.006+Math.random()*.02
+ }));
+}
+function draw(){
+ ctx.clearRect(0,0,w,h);
+ for(const a of stars){
+  a.p+=a.s;
+  let alpha=.2+.8*(.5+.5*Math.sin(a.p));
+  ctx.beginPath();
+  ctx.arc(a.x,a.y,a.r,0,Math.PI*2);
+  ctx.fillStyle=`rgba(240,220,255,${alpha})`;
+  ctx.shadowBlur=10;
+  ctx.shadowColor="#d5a6f0";
+  ctx.fill();
+ }
+ requestAnimationFrame(draw);
+}
+resize();
+addEventListener("resize",resize);
+draw();
+
+function openLetter(){
+ const l=document.getElementById("letter");
+ l.classList.add("show");
+ setTimeout(()=>l.scrollIntoView({behavior:"smooth",block:"start"}),100);
+}
+</script>
+</body>
+</html>
